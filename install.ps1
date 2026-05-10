@@ -1,5 +1,5 @@
 # Claude Code Power Pack - Windows Installer
-# Usage: irm https://raw.githubusercontent.com/YOUR_USERNAME/claude-code-power-pack/main/install.ps1 | iex
+# Usage: irm https://raw.githubusercontent.com/JunCola1017/claude-code-power-pack/main/install.ps1 | iex
 
 $ErrorActionPreference = "Stop"
 
